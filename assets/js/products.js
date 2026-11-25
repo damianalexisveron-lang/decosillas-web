@@ -344,7 +344,7 @@ export const products = [
     id: "allegra",
     name: "Silla Allegra",
     category: "plastico",
-    price: 23000,
+    price: 25000,
     min: 4,
     description: "Silla plástica.",
     images: ["allegra-1.jpg", "allegra-2.jpg"]
@@ -353,7 +353,7 @@ export const products = [
     id: "roma-blanca",
     name: "Silla Roma Blanca",
     category: "plastico",
-    price: 23000,
+    price: 25000,
     min: 4,
     description: "Silla plástica.",
     images: ["roma-blanca-1.jpg"]
@@ -362,7 +362,7 @@ export const products = [
     id: "roma-negra",
     name: "Silla Roma Negra",
     category: "plastico",
-    price: 23000,
+    price: 25000,
     min: 4,
     description: "Silla plástica.",
     images: ["roma-negra-1.jpg"]
