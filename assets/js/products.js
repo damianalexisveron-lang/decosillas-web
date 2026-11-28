@@ -26,6 +26,7 @@ export const products = [
     name: "Silla Bali",
     category: "madera",
     price: 119999,
+    transferPrice: 124999,
     min: 1,
     description: "Silla de madera Petiribí.",
     images: ["bali-1.jpg", "bali-2.jpg"]
@@ -35,6 +36,7 @@ export const products = [
     name: "Silla Bali Tejida",
     category: "madera",
     price: 129999,
+    transferPrice: 134999,
     min: 1,
     description: "Silla Bali tejida.",
     images: ["bali-tejida-1.jpg"]
@@ -44,6 +46,7 @@ export const products = [
     name: "Silla Bali Tapizada",
     category: "madera",
     price: 129999,
+    transferPrice: 134999,
     min: 1,
     description: "Silla Bali tapizada de Petiribí.",
     images: ["bali-tapizada-1.jpg"]
@@ -321,7 +324,7 @@ export const products = [
     id: "amsterdam",
     name: "Ámsterdam",
     category: "yute",
-    price: 45000,
+    price: 50000,
     min: 1,
     description: "Modelo Ámsterdam.",
     images: ["amsterdam-1.jpg"]
