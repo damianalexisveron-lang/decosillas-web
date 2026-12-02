@@ -379,6 +379,7 @@ export const products = [
     min: 4,
     description: "Silla Tulip.",
     images: ["tulip-1.jpg"]
+    outOfStock: true
   },
   {
     id: "windsor",
