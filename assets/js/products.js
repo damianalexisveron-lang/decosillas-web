@@ -350,7 +350,7 @@ export const products = [
     price: 25000,
     min: 4,
     description: "Silla plástica.",
-    images: ["allegra-1.jpg", "allegra-2.jpg"]
+    images: ["allegra-1.jpg", "allegra-2.jpg"],
     outOfStock: true
   },
   {
@@ -379,7 +379,7 @@ export const products = [
     transferPrice: 124999,
     min: 4,
     description: "Silla Tulip.",
-    images: ["tulip-1.jpg"]
+    images: ["tulip-1.jpg"],
     outOfStock: true
   },
   {
