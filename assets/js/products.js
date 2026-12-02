@@ -351,6 +351,7 @@ export const products = [
     min: 4,
     description: "Silla plástica.",
     images: ["allegra-1.jpg", "allegra-2.jpg"]
+    outOfStock: true
   },
   {
     id: "roma-blanca",
