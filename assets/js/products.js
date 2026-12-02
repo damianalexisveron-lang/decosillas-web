@@ -173,15 +173,15 @@ export const products = [
     images: ["rufina-tapizada-1.jpg"]
   },
   {
-    id: "ibiza-tapizada",
-    name: "Ibiza Tapizada",
-    category: "madera",
-    price: 139999,
-    min: 1,
-    description: "Ibiza tapizada.",
-    images: ["ibiza-tapizada-1.jpg"],
-    outOfStock: true
-  },
+  id: "ibiza-tapizada",
+  name: "Ibiza Tapizada",
+  category: "madera",
+  price: 139999,
+  min: 1,
+  description: "Ibiza tapizada.",
+  images: ["ibiza-tapizada-1.jpg"],
+  outOfStock: true
+},
 
   // ==================================
   // LINEA YUTE / ENTRELAZADAS
@@ -431,27 +431,27 @@ export const products = [
   // ==================================
 
   {
-    id: "gamer-roja",
-    name: "Gamer Roja",
-    category: "oficina",
-    price: 119999,
-    transferPrice: 130000,
-    min: 1,
-    description: "Silla gamer.",
-    images: ["gamer-roja-1.jpg"],
-    outOfStock: true
-  },
+  id: "gamer-roja",
+  name: "Gamer Roja",
+  category: "oficina",
+  price: 119999,
+  transferPrice: 130000,
+  min: 1,
+  description: "Silla gamer.",
+  images: ["gamer-roja-1.jpg"],
+  outOfStock: true
+},
   {
-    id: "gamer-negra",
-    name: "Gamer Negra",
-    category: "oficina",
-    price: 120000,
-    transferPrice: 130000,
-    min: 1,
-    description: "Silla gamer.",
-    images: ["gamer-negra-1.jpg"],
-    outOfStock: true
-  },
+  id: "gamer-negra",
+  name: "Gamer Negra",
+  category: "oficina",
+  price: 120000,
+  transferPrice: 130000,
+  min: 1,
+  description: "Silla gamer.",
+  images: ["gamer-negra-1.jpg"],
+  outOfStock: true
+},
   {
     id: "baston",
     name: "Silla Bastón",
