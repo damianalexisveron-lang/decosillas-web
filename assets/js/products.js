@@ -1,4 +1,3 @@
-
 /*
   DECOSILLAS - CATALOGO COMPLETO
   price = efectivo
@@ -173,15 +172,15 @@ export const products = [
     images: ["rufina-tapizada-1.jpg"]
   },
   {
-  id: "ibiza-tapizada",
-  name: "Ibiza Tapizada",
-  category: "madera",
-  price: 139999,
-  min: 1,
-  description: "Ibiza tapizada.",
-  images: ["ibiza-tapizada-1.jpg"],
-  outOfStock: true
-},
+    id: "ibiza-tapizada",
+    name: "Ibiza Tapizada",
+    category: "madera",
+    price: 139999,
+    min: 1,
+    description: "Ibiza tapizada.",
+    images: ["ibiza-tapizada-1.jpg"],
+    outOfStock: true
+  },
 
   // ==================================
   // LINEA YUTE / ENTRELAZADAS
@@ -362,7 +361,8 @@ export const products = [
     price: 25000,
     min: 4,
     description: "Silla plástica.",
-    images: ["roma-blanca-1.jpg"]
+    images: ["roma-blanca-1.jpg"],
+    outOfStock: true
   },
   {
     id: "roma-negra",
@@ -431,27 +431,27 @@ export const products = [
   // ==================================
 
   {
-  id: "gamer-roja",
-  name: "Gamer Roja",
-  category: "oficina",
-  price: 119999,
-  transferPrice: 130000,
-  min: 1,
-  description: "Silla gamer.",
-  images: ["gamer-roja-1.jpg"],
-  outOfStock: true
-},
+    id: "gamer-roja",
+    name: "Gamer Roja",
+    category: "oficina",
+    price: 119999,
+    transferPrice: 130000,
+    min: 1,
+    description: "Silla gamer.",
+    images: ["gamer-roja-1.jpg"],
+    outOfStock: true
+  },
   {
-  id: "gamer-negra",
-  name: "Gamer Negra",
-  category: "oficina",
-  price: 120000,
-  transferPrice: 130000,
-  min: 1,
-  description: "Silla gamer.",
-  images: ["gamer-negra-1.jpg"],
-  outOfStock: true
-},
+    id: "gamer-negra",
+    name: "Gamer Negra",
+    category: "oficina",
+    price: 120000,
+    transferPrice: 130000,
+    min: 1,
+    description: "Silla gamer.",
+    images: ["gamer-negra-1.jpg"],
+    outOfStock: true
+  },
   {
     id: "baston",
     name: "Silla Bastón",
@@ -460,7 +460,8 @@ export const products = [
     transferPrice: 115000,
     min: 1,
     description: "Silla Bastón.",
-    images: ["baston-1.jpg"]
+    images: ["baston-1.jpg"],
+    outOfStock: true
   },
   {
     id: "sillon-ejecutivo-apoyapies",
@@ -470,7 +471,8 @@ export const products = [
     transferPrice: 140000,
     min: 1,
     description: "Sillón ejecutivo con apoyapiés.",
-    images: ["sillon-ejecutivo-apoyapies-1.jpg"]
+    images: ["sillon-ejecutivo-apoyapies-1.jpg"],
+    outOfStock: true
   },
   {
     id: "sillon-ejecutivo-sin-apoyapies",
@@ -490,7 +492,8 @@ export const products = [
     transferPrice: 130000,
     min: 1,
     description: "Mesa Gamer.",
-    images: ["mesa-gamer-1.jpg"]
+    images: ["mesa-gamer-1.jpg"],
+    outOfStock: true
   },
 
   // ==================================
