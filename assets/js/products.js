@@ -1,3 +1,4 @@
+
 /*
   DECOSILLAS - CATALOGO COMPLETO
   price = efectivo
@@ -178,7 +179,8 @@ export const products = [
     price: 139999,
     min: 1,
     description: "Ibiza tapizada.",
-    images: ["ibiza-tapizada-1.jpg"]
+    images: ["ibiza-tapizada-1.jpg"],
+    outOfStock: true
   },
 
   // ==================================
@@ -436,7 +438,8 @@ export const products = [
     transferPrice: 130000,
     min: 1,
     description: "Silla gamer.",
-    images: ["gamer-roja-1.jpg"]
+    images: ["gamer-roja-1.jpg"],
+    outOfStock: true
   },
   {
     id: "gamer-negra",
@@ -446,7 +449,8 @@ export const products = [
     transferPrice: 130000,
     min: 1,
     description: "Silla gamer.",
-    images: ["gamer-negra-1.jpg"]
+    images: ["gamer-negra-1.jpg"],
+    outOfStock: true
   },
   {
     id: "baston",
