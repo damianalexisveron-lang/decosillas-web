@@ -78,7 +78,7 @@ export const products = [
     min: 1,
     description: "Poltrona de Petiribí con apoyabrazos.",
     images: ["poltrona-apoyabrazos-1.jpg"]
-    outOfStock: true
+  
   },
   {
     id: "nordico-x",
