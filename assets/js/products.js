@@ -1,3 +1,4 @@
+
 /*
   DECOSILLAS - CATALOGO COMPLETO
   price = efectivo
@@ -17,9 +18,7 @@ export const categories = [
 
 export const products = [
 
-  // ==================================
   // MADERA PETIRIBI
-  // ==================================
 
   {
     id: "bali",
@@ -77,8 +76,8 @@ export const products = [
     price: 169999,
     min: 1,
     description: "Poltrona de Petiribí con apoyabrazos.",
-    images: ["poltrona-apoyabrazos-1.jpg"]
-  
+    images: ["poltrona-apoyabrazos-1.jpg"],
+    outOfStock: true
   },
   {
     id: "nordico-x",
@@ -179,12 +178,10 @@ export const products = [
     price: 139999,
     min: 1,
     description: "Ibiza tapizada.",
-    images: ["ibiza-tapizada-1.jpg"],
+    images: ["ibiza-tapizada-1.jpg"]
   },
 
-  // ==================================
   // LINEA YUTE / ENTRELAZADAS
-  // ==================================
 
   {
     id: "tulum-comun",
@@ -340,9 +337,7 @@ export const products = [
     images: ["mecedora-1.jpg"]
   },
 
-  // ==================================
   // PLASTICO
-  // ==================================
 
   {
     id: "allegra",
@@ -352,7 +347,7 @@ export const products = [
     min: 4,
     description: "Silla plástica.",
     images: ["allegra-1.jpg", "allegra-2.jpg"],
-    
+    outOfStock: true
   },
   {
     id: "roma-blanca",
@@ -361,8 +356,7 @@ export const products = [
     price: 25000,
     min: 4,
     description: "Silla plástica.",
-    images: ["roma-blanca-1.jpg"],
-    
+    images: ["roma-blanca-1.jpg"]
   },
   {
     id: "roma-negra",
@@ -426,9 +420,7 @@ export const products = [
     images: ["positano-1.jpg"]
   },
 
-  // ==================================
   // OFICINA / GAMER
-  // ==================================
 
   {
     id: "gamer-roja",
@@ -460,8 +452,7 @@ export const products = [
     transferPrice: 115000,
     min: 1,
     description: "Silla Bastón.",
-    images: ["baston-1.jpg"],
-    outOfStock: true
+    images: ["baston-1.jpg"]
   },
   {
     id: "sillon-ejecutivo-apoyapies",
@@ -471,8 +462,7 @@ export const products = [
     transferPrice: 140000,
     min: 1,
     description: "Sillón ejecutivo con apoyapiés.",
-    images: ["sillon-ejecutivo-apoyapies-1.jpg"],
-    outOfStock: true
+    images: ["sillon-ejecutivo-apoyapies-1.jpg"]
   },
   {
     id: "sillon-ejecutivo-sin-apoyapies",
@@ -482,7 +472,7 @@ export const products = [
     transferPrice: 129999,
     min: 1,
     description: "Sillón ejecutivo sin apoyapiés.",
-    images: ["sillon-ejecutivo-sin-apoyapies-1.jpg"]
+    images: ["sillon-ejecutivo-sin-apoyapies-1.jpg"],
     outOfStock: true
   },
   {
@@ -493,13 +483,10 @@ export const products = [
     transferPrice: 130000,
     min: 1,
     description: "Mesa Gamer.",
-    images: ["mesa-gamer-1.jpg"],
-    outOfStock: true
+    images: ["mesa-gamer-1.jpg"]
   },
 
-  // ==================================
   // METAL / TOLIX - SIN STOCK
-  // ==================================
 
   {
     id: "silla-tolix",
@@ -532,9 +519,7 @@ export const products = [
     images: ["banqueta-tolix-1.jpg"]
   },
 
-  // ==================================
   // COMBOS GERVASONI
-  // ==================================
 
   {
     id: "combo-gervasoni-2-individuales-mesa",
@@ -555,9 +540,7 @@ export const products = [
     images: ["combo-gervasoni-2-individuales-doble-mesa-1.jpg"]
   },
 
-  // ==================================
   // COMBOS CON TULIP
-  // ==================================
 
   {
     id: "combo-redonda-vidrio-tulip",
@@ -614,9 +597,7 @@ export const products = [
     images: ["combo-rectangular-negra-tulip-1.jpg"]
   },
 
-  // ==================================
   // COMBOS CON WINDSOR - SIN STOCK
-  // ==================================
 
   {
     id: "combo-redonda-vidrio-windsor",
