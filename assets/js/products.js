@@ -78,6 +78,7 @@ export const products = [
     min: 1,
     description: "Poltrona de Petiribí con apoyabrazos.",
     images: ["poltrona-apoyabrazos-1.jpg"]
+    outOfStock: true
   },
   {
     id: "nordico-x",
@@ -179,7 +180,6 @@ export const products = [
     min: 1,
     description: "Ibiza tapizada.",
     images: ["ibiza-tapizada-1.jpg"],
-    outOfStock: true
   },
 
   // ==================================
@@ -483,6 +483,7 @@ export const products = [
     min: 1,
     description: "Sillón ejecutivo sin apoyapiés.",
     images: ["sillon-ejecutivo-sin-apoyapies-1.jpg"]
+    outOfStock: true
   },
   {
     id: "mesa-gamer",
